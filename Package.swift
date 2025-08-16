@@ -1,0 +1,27 @@
+// swift-tools-version:5.3
+
+import PackageDescription
+
+let package = Package(
+    name: "KafkaRefresh",
+    platforms: [
+        .iOS(.v9)
+    ],
+    products: [
+        .library(
+            name: "KafkaRefresh",
+            targets: ["KafkaRefresh"]
+        )
+    ],
+    targets: [
+        .target(
+            name: "KafkaRefresh",
+            dependencies: [],
+            path: "KafkaRefresh",
+            resources: [
+                .copy("Resource/Image.bundle")
+            ],
+            publicHeadersPath: "include"
+        )
+    ]
+)
