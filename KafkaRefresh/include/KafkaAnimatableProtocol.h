@@ -1,1 +1,0 @@
-../UIKit/LayerKit/KafkaAnimatableProtocol.h

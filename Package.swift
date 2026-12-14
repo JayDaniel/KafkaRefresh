@@ -21,7 +21,13 @@ let package = Package(
             resources: [
                 .copy("Resource/Image.bundle")
             ],
-            publicHeadersPath: "include"
+            publicHeadersPath: "include",
+            cSettings: [
+                .headerSearchPath("Category"),
+                .headerSearchPath("UIKit/HeadKit"),
+                .headerSearchPath("UIKit/FootKit"),
+                .headerSearchPath("UIKit/LayerKit"),
+            ]
         )
     ]
 )

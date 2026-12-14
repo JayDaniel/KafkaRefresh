@@ -1,1 +1,0 @@
-../UIKit/FootKit/KafkaArrowFooter.h
